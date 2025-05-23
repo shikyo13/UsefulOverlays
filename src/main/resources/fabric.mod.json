@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "usefuloverlays",
+	"version": "${version}",
+	"name": "Useful Overlays",
+	"description": "Visual overlays for light levels, spawn areas, and other useful game information",
+	"authors": [
+		"ZeroTheAbsolute"
+	],
+	"contact": {
+		"homepage": "https://github.com/ZeroTheAbsolute/UsefulOverlays",
+		"sources": "https://github.com/ZeroTheAbsolute/UsefulOverlays"
+	},
+	"license": "MIT",
+	"icon": "assets/usefuloverlays/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.zerotheabsolute.usefuloverlays.UsefulOverlaysMod"
+		],
+		"client": [
+			"com.zerotheabsolute.usefuloverlays.UsefulOverlaysClient"
+		]
+	},
+	"mixins": [
+		"usefuloverlays.mixins.json",
+		{
+			"config": "usefuloverlays.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.5",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
