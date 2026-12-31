@@ -1,21 +1,23 @@
 # Useful Overlays
 
-A Minecraft Fabric mod that provides various visual overlays to help players understand game mechanics.
+The [version comparison](Docs/Navigation.md) distinguishes the hosted 1.0.0 implementation at `7351572` from the separate development variant. The development changes are outside this release.
 
-## Features
+A Minecraft 1.21.5 Fabric client mod. [Architecture diagrams](Docs/Architecture.drawio) | [Runtime and controls](Docs/Project-overview.md) | [Getting started](Docs/Getting-started.md) | [Version comparison](Docs/Versions.md)
+
+## Baseline features at 7351572
 
 ### Light Level Overlay (F7)
-- Shows light levels on blocks with colored outlines and numbers
-- **Red (0)**: Hostile mobs can spawn
-- **Yellow (1-7)**: Mobs can spawn in darkness  
-- **Green (8+)**: Safe from mob spawning
+- F7 toggles the overlay. The renderer can exit without drawing when shared vertex consumers are unavailable. See [render timing](Docs/Runtime.md).
+- A light value of zero is marked red.
+- Values from one through seven are marked yellow.
+- Higher values are marked green. Light alone cannot establish spawn safety.
 - Displays up to 24 blocks in all directions
 
-### Planned Features
+### Features outside this baseline
 - Spawn/Despawn sphere visualization
 - Spawner activation radius
 - Spawn chunks display
-- And more!
+- The [version comparison](Docs/Versions.md) distinguishes local changes from committed behavior. Both versions report 1.0.0.
 
 ## Requirements
 - Minecraft 1.21.5
@@ -33,3 +35,7 @@ MIT License
 
 ## Author
 ZeroTheAbsolute
+
+## Engineering documentation
+
+[Navigation](Docs/Navigation.md) | [Build and packaging](Docs/Engineering.md) | [Change guide](Docs/Change-guide.md)
